@@ -1,4 +1,4 @@
-**##20190525A*
+## 20190525A
 * !dice -> rolls a dice
 * !coinflip -> flips a coin
 
